@@ -1,8 +1,8 @@
 ## PATCHES
 
-#### Patches for [github/lucjan-kernels](https://github.com/sirlucjan/lucjan-kernels/) / [gitlab/lucjan-kernels](https://gitlab.com/sirlucjan/lucjan-kernels/)
+#### Patches for [github/lucjan-kernels](https://github.com/sirlucjan/lucjan-kernels) / [gitlab/lucjan-kernels](https://gitlab.com/sirlucjan/lucjan-kernels)
 
-#### Patches for [github/linux-lucjan](https://github.com/sirlucjan/linux-lucjan/) / [gitlab/linux-lucjan](https://gitlab.com/sirlucjan/linux-lucjan/)
+#### Patches for [github/linux-lucjan](https://github.com/sirlucjan/linux-lucjan) / [gitlab/linux-lucjan](https://gitlab.com/sirlucjan/linux-lucjan)
 
 Here are patches reformatted (with `git format-patch` and/or `git diff`) and rebased from: 
 
@@ -31,4 +31,3 @@ Here are patches reformatted (with `git format-patch` and/or `git diff`) and reb
 - [LL-branding](https://github.com/sirlucjan/kernel-patches/tree/master/5.6/ll-branding) / [LL-branding](https://gitlab.com/sirlucjan/kernel-patches/tree/master/5.6/ll-branding)
 
 - [MARC](https://marc.info/?l=linux-block&r=1&w=1)
-
